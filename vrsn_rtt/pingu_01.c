@@ -11,8 +11,7 @@
 #include <unistd.h>
 #include <netinet/ip.h>
 #include <netinet/ip_icmp.h>
-int 
-main(int argc, char **argv)
+int main(int argc, char **argv)
 {
 	if (argc == 2) {
 		struct sockaddr_in socking_off;
