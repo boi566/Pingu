@@ -1,5 +1,6 @@
 this is a ping recreation i'm trying to make,
 the latest version (vrsn_tmout) is released,
+
 WARNING - requires a linux , bsd , macos or
 any other unix-based OS except windows as it has proprietary
 sockets, meaning ill have to rewrite parts of it in windows,
