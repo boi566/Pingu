@@ -1,5 +1,5 @@
 this is a ping recreation i'm trying to make,
-the latest version (vrsn_tmout) is released.
+the latest version (vrsn_rtt) is released.
 
 WARNING - requires a linux , bsd , macos or
 any other unix-based OS except windows as it has proprietary
